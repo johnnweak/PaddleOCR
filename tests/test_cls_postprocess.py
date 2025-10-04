@@ -10,7 +10,6 @@ sys.path.append(os.path.abspath(os.path.join(current_dir, "..")))
 
 from ppocr.postprocess.cls_postprocess import ClsPostProcess
 
-
 # Fixtures for common test inputs
 @pytest.fixture
 def preds_tensor():
