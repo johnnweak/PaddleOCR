@@ -15,7 +15,6 @@ from ppocr.postprocess.cls_postprocess import ClsPostProcess
 def preds_tensor():
     return paddle.to_tensor(np.array([[0.1, 0.7, 0.2], [0.3, 0.3, 0.4]]))
 
-
 @pytest.fixture
 def label_list():
     return {0: "class0", 1: "class1", 2: "class2"}
